@@ -1,0 +1,16 @@
+.ss{
+    color: rgb(29, 173, 125);
+}
+#tt{
+    color: firebrick;
+}
+#th{
+    color: blueviolet;
+}
+.hh{
+    background-color: bisque;
+}
+
+body{
+    background-color: aqua;
+}
